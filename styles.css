@@ -1,0 +1,12 @@
+table, td {
+    border: 2px solid red;
+}
+
+table {
+    margin: 40px auto;
+}
+
+body {
+    background-color: black;
+    color: antiquewhite;
+}
